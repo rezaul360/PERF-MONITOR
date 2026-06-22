@@ -262,7 +262,7 @@ Planned Features:
 
 Rezaul Karim
 
-GitHub: https://github.com/your-username
+GitHub: https://github.com/rezaul360
 
 ---
 
