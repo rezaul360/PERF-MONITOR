@@ -99,21 +99,11 @@ It is designed to be lightweight, responsive, and visually appealing.
 
 ### Dashboard
 
-Add your screenshot here:
-
-```
-screenshots/dashboard.png
-```
+![Dashboard](screenshots/dashboard.png)
 
 ### Process Manager
 
-Add your screenshot here:
-
-```
-screenshots/process-manager.png
-```
-
----
+![Process Manager](screenshots/process-manager.png)
 
 ## Technology Stack
 
@@ -271,4 +261,5 @@ GitHub: https://github.com/rezaul360
 This project is licensed under the MIT License.
 
 Feel free to use, modify, and distribute this project.
+
 # PERF-MONITOR
